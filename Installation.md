@@ -5,6 +5,9 @@
 1. Download Nodejs tar files
 
  ```
+  pwd
+  sudo mkdir /home/root
+  cd /home/root
   wget https://nodejs.org/dist/v10.15.3/node-v10.15.3-linux-x64.tar.xz
  ```
 
@@ -13,6 +16,8 @@
  ```
   VERSION=v10.15.3
   DISTRO=linux-x64
+  echo $VERSION
+  echo $DISTRO
   sudo mkdir -p /usr/local/lib/nodejs
   sudo tar -xJvf node-$VERSION-$DISTRO.tar.xz -C /usr/local/lib/nodejs 
  ```
