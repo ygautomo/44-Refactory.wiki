@@ -2,30 +2,36 @@
 ***
 ### How to install Node.js via binary archive on Linux?
 
-1. Unzip the binary archive to any directory you wanna install Node, I use `/usr/local/lib/nodejs`
+1. Download Nodejs tar files
 
  ```
-  VERSION=v10.15.0
+  wget https://nodejs.org/dist/v10.15.3/node-v10.15.3-linux-x64.tar.xz
+ ```
+
+2. Unzip the binary archive to any directory you wanna install Node, I use `/usr/local/lib/nodejs`
+
+ ```
+  VERSION=v10.15.3
   DISTRO=linux-x64
   sudo mkdir -p /usr/local/lib/nodejs
   sudo tar -xJvf node-$VERSION-$DISTRO.tar.xz -C /usr/local/lib/nodejs 
  ```
 
-2. Set the environment variable `~/.profile`, add below to the end
+3. Set the environment variable `~/.profile`, add below to the end
 
  ```
  # Nodejs
- VERSION=v10.15.0
+ VERSION=v10.15.3
  DISTRO=linux-x64
  export PATH=/usr/local/lib/nodejs/node-$VERSION-$DISTRO/bin:$PATH
  ```
-3. Refresh profile
+4. Refresh profile
 
 ```
 . ~/.profile
 ```
 
-4. Test installation using
+5. Test installation using
 
  `$ node -v`
  
@@ -47,7 +53,7 @@ v10.15.1
   modules: '64',
   napi: '3',
   nghttp2: '1.34.0',
-  node: '10.15.1',
+  node: '10.15.3',
   openssl: '1.1.0j',
   tz: '2018e',
   unicode: '11.0',
